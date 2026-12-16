@@ -2,7 +2,7 @@
 
 SwiftUI + motor original Firebird (C/C++). Sin Qt.
 
-## Problemas que se corrigieron respecto a tu versión anterior
+## Problemas que se corrigieron respecto a la versión anterior
 
 1. **Dos puntos de entrada `@main`** → solo queda `TexasEmuApp.swift`
 2. **ContentView antiguo** (“Hello, world!”) eliminado
