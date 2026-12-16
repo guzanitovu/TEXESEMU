@@ -31,7 +31,7 @@ SwiftUI + motor original Firebird (C/C++). Sin Qt.
 
 ### Si aún falla la compilación
 
-- Asegúrate de que **no** se compilan: `os-win32.c`, `os-android.cpp`, `os-emscripten.c`, `os-macos.c` (usa solo `os-linux.c`).
+- Asegúrate de que **no** se compilan: `os-win32.c`, `os-android.cpp`, `os-emscripten.c`, (`os-macos.c`).
 - Si un `.S` da error, quítalo del target temporalmente (JIT se desactiva con `NO_TRANSLATION`).
 - Si falta un símbolo, copia el mensaje de error completo.
 
