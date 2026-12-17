@@ -37,16 +37,16 @@ SwiftUI + motor original Firebird (C/C++). Sin Qt.
 
 ## Uso
 
-1. Elige el modelo (CX, CX II, etc.)
-2. Selecciona archivos **Boot1** y **Flash**
+1. descarga el dmg y el zip recursos. instala el programa.
+2. Selecciona archivos **Boot1** y **Flash** (solo si es necesario)
 3. Pulsa **Start**
-4. Usa el teclado del Mac, el keypad en pantalla o el touchpad
-5. Save / Load Snapshot cuando quieras
+4. Usa el teclado del Mac, el keypad en pantalla o el touchpad (el pad de la calculadora funciona con click derecho y se pone en azul)
+5. tiene un modulo de carga de archivos tus y un modulo de compilación de codigo LUA que compila un .tns para la creación de programas personalizados.
 
 ## Archivos necesarios
 
 Necesitas dumps de calculadora real:
 - `boot1.img` (o similar)
-- imagen Flash del sistema operativo
+- imagen Flash compartido en el zip recursos.
 
 Sin ellos el emulador no puede arrancar (es normal).
